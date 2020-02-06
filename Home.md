@@ -5,10 +5,8 @@
 - [<code>Emitter</code>](Exomia.ParticleSystem#emitter)
 - [<code>IEmitter</code>](Exomia.ParticleSystem#iemitter)
 - [<code>IModifier</code>](Exomia.ParticleSystem#imodifier)
-- [<code>IModifierExecutionStrategy</code>](Exomia.ParticleSystem#imodifierexecutionstrategy)
 - [<code>IParticleSystem</code>](Exomia.ParticleSystem#iparticlesystem)
 - [<code>IProfile</code>](Exomia.ParticleSystem#iprofile)
-- [<code>ParallelModifierExecutionStrategy</code>](Exomia.ParticleSystem#parallelmodifierexecutionstrategy)
 - [<code>Particle</code>](Exomia.ParticleSystem#particle)
 - [<code>ParticleSystem</code>](Exomia.ParticleSystem#particlesystem)
 - [<code>Range</code>](Exomia.ParticleSystem#range)
@@ -16,7 +14,12 @@
 - [<code>RangeF</code>](Exomia.ParticleSystem#rangef)
 - [<code>ReleaseParameter<T></code>](Exomia.ParticleSystem#releaseparametert)
 - [<code>ReleaseParameters</code>](Exomia.ParticleSystem#releaseparameters)
-- [<code>SerialModifierExecutionStrategy</code>](Exomia.ParticleSystem#serialmodifierexecutionstrategy)
+
+## [Exomia.ParticleSystem.ModifierExecutionStrategy](Exomia.ParticleSystem.ModifierExecutionStrategy)
+
+- [<code>IModifierExecutionStrategy</code>](Exomia.ParticleSystem.ModifierExecutionStrategy#imodifierexecutionstrategy)
+- [<code>ParallelModifierExecutionStrategy</code>](Exomia.ParticleSystem.ModifierExecutionStrategy#parallelmodifierexecutionstrategy)
+- [<code>SerialModifierExecutionStrategy</code>](Exomia.ParticleSystem.ModifierExecutionStrategy#serialmodifierexecutionstrategy)
 
 ## [Exomia.ParticleSystem.Modifiers](Exomia.ParticleSystem.Modifiers)
 

@@ -68,19 +68,6 @@ public interface Exomia.ParticleSystem.IModifier
 <details><summary><code>void</code> Update(<code>Single</code> elapsedSeconds, <code>Particle*</code> particle, <code>Int32</code> count)</summary><h3>Summary:</h3><p>Updates this object.</p><h3>Parameter:</h3><p><ul><li><code>elapsedSeconds</code> - The elapsed in seconds.</li><li><code>particle</code> - [in,out] If non-, the particle.</li><li><code>count</code> - Number of.</li></ul></p><hr /></details>
 
 ___
-# <code>IModifierExecutionStrategy</code>
-
-Interface for modifier execution strategy.
-```csharp
-public interface Exomia.ParticleSystem.IModifierExecutionStrategy
-
-```
-
-## Methods
-
-<details><summary><code>void</code> ExecuteModifiers(<code>IModifier[]</code> modifiers, <code>Single</code> elapsedSeconds, <code>Particle*</code> particle, <code>Int32</code> count)</summary><h3>Summary:</h3><p>Executes the modifiers operation.</p><h3>Parameter:</h3><p><ul><li><code>modifiers</code> - The modifiers.</li><li><code>elapsedSeconds</code> - The elapsed in seconds.</li><li><code>particle</code> - [in,out] If non-, the particle.</li><li><code>count</code> - Number of.</li></ul></p><hr /></details>
-
-___
 # <code>IParticleSystem</code>
 
 Interface for particle system.
@@ -116,30 +103,6 @@ public interface Exomia.ParticleSystem.IProfile
 ## Methods
 
 <details><summary><code>void</code> GetOffsetAndVelocity(<code>Vector2*</code> offset, <code>Vector2*</code> velocity)</summary><h3>Summary:</h3><p>Gets offset and velocity.</p><h3>Parameter:</h3><p><ul><li><code>offset</code> - [in,out] If non-, the offset.</li><li><code>velocity</code> - [in,out] If non-, the velocity.</li></ul></p><hr /></details>
-
-___
-# <code>ParallelModifierExecutionStrategy</code>
-
-A parallel modifier execution strategy. This class cannot be inherited.
-```csharp
-public class Exomia.ParticleSystem.ParallelModifierExecutionStrategy
-    : IModifierExecutionStrategy
-
-```
-
-## Constructors
-
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ParallelModifierExecutionStrategy()<br /></dl>
-
-___
-## Methods
-
-<details><summary><code>void</code> ExecuteModifiers(<code>IModifier[]</code> modifiers, <code>Single</code> elapsedSeconds, <code>Particle*</code> particle, <code>Int32</code> count)</summary><h3>Summary:</h3><p>Executes the modifiers operation.</p><h3>Parameter:</h3><p><ul><li><code>modifiers</code> - The modifiers.</li><li><code>elapsedSeconds</code> - The elapsed in seconds.</li><li><code>particle</code> - [in,out] If non-, the particle.</li><li><code>count</code> - Number of.</li></ul></p><hr /></details>
-
-___
-## Static Fields
-
-<details><summary><code>ParallelModifierExecutionStrategy</code> Default</summary><h3>Summary:</h3><p>The default.</p><hr /></details>
 
 ___
 # <code>Particle</code>
@@ -295,29 +258,5 @@ public struct Exomia.ParticleSystem.ReleaseParameters
 <details><summary><code>ReleaseParameter<Single></code> Rotation</summary><h3>Summary:</h3><p>The rotation.</p><hr /></details>
 <details><summary><code>ReleaseParameter<Single></code> Scale</summary><h3>Summary:</h3><p>The scale.</p><hr /></details>
 <details><summary><code>ReleaseParameter<Single></code> Speed</summary><h3>Summary:</h3><p>The speed.</p><hr /></details>
-
-___
-# <code>SerialModifierExecutionStrategy</code>
-
-A serial modifier execution strategy. This class cannot be inherited.
-```csharp
-public class Exomia.ParticleSystem.SerialModifierExecutionStrategy
-    : IModifierExecutionStrategy
-
-```
-
-## Constructors
-
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> SerialModifierExecutionStrategy()<br /></dl>
-
-___
-## Methods
-
-<details><summary><code>void</code> ExecuteModifiers(<code>IModifier[]</code> modifiers, <code>Single</code> elapsedSeconds, <code>Particle*</code> particle, <code>Int32</code> count)</summary><h3>Summary:</h3><p>Executes the modifiers operation.</p><h3>Parameter:</h3><p><ul><li><code>modifiers</code> - The modifiers.</li><li><code>elapsedSeconds</code> - The elapsed in seconds.</li><li><code>particle</code> - [in,out] If non-, the particle.</li><li><code>count</code> - Number of.</li></ul></p><hr /></details>
-
-___
-## Static Fields
-
-<details><summary><code>SerialModifierExecutionStrategy</code> Default</summary><h3>Summary:</h3><p>The default.</p><hr /></details>
 
 ___
