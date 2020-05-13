@@ -9,7 +9,7 @@ public class Exomia.ParticleSystem.Emitter
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Emitter(<code>Int32</code> capacity, <code>TimeSpan</code> lifespan, <code>IProfile</code> profile)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.ParticleSystem#emitter">Exomia.ParticleSystem.Emitter</a> class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li><li><code>lifespan</code> - The lifespan.</li><li><code>profile</code> - The profile.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Emitter(<code>Int32</code> capacity, <code>TimeSpan</code> lifespan, <code>IProfile</code> profile)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li><li><code>lifespan</code> - The lifespan.</li><li><code>profile</code> - The profile.</li></ul></p><hr /></details>
 
 ___
 ## Properties
@@ -142,7 +142,7 @@ public class Exomia.ParticleSystem.ParticleSystem
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ParticleSystem()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.ParticleSystem#particlesystem">Exomia.ParticleSystem.ParticleSystem</a> class.</p><hr /></details>
+<details><summary><code>.ctor</code> ParticleSystem()</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><hr /></details>
 
 ___
 ## Properties
@@ -172,7 +172,7 @@ public class Exomia.ParticleSystem.Range
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Range(<code>Int32</code> min, <code>Int32</code> max)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.ParticleSystem#range">Exomia.ParticleSystem.Range</a> class.</p><h3>Parameter:</h3><p><ul><li><code>min</code> - The minimum.</li><li><code>max</code> - The maximum.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Range(<code>Int32</code> min, <code>Int32</code> max)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>min</code> - The minimum.</li><li><code>max</code> - The maximum.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -191,7 +191,7 @@ public class Exomia.ParticleSystem.RangeColor
 
 ## Constructors
 
-<details><summary><code>.ctor</code> RangeColor(<code>Color</code> min, <code>Color</code> max)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.ParticleSystem#rangecolor">Exomia.ParticleSystem.RangeColor</a> class.</p><h3>Parameter:</h3><p><ul><li><code>min</code> - The minimum.</li><li><code>max</code> - The maximum.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> RangeColor(<code>Color</code> min, <code>Color</code> max)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>min</code> - The minimum.</li><li><code>max</code> - The maximum.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -210,7 +210,7 @@ public class Exomia.ParticleSystem.RangeF
 
 ## Constructors
 
-<details><summary><code>.ctor</code> RangeF(<code>Single</code> min, <code>Single</code> max)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.ParticleSystem#rangef">Exomia.ParticleSystem.RangeF</a> class.</p><h3>Parameter:</h3><p><ul><li><code>min</code> - The minimum.</li><li><code>max</code> - The maximum.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> RangeF(<code>Single</code> min, <code>Single</code> max)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>min</code> - The minimum.</li><li><code>max</code> - The maximum.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -228,7 +228,7 @@ public class Exomia.ParticleSystem.ReleaseParameter<T>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ReleaseParameter`1(<code>T</code> value)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="ReleaseParameter&lt;T&gt;"/&gt; class.</p><h3>Parameter:</h3><p><ul><li><code>value</code> - The value.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ReleaseParameter`1(<code>T</code> value)</summary><h3>Summary:</h3><p>Initializes a new instance of the <see cref="ReleaseParameter<T>"/> class.</p><h3>Parameter:</h3><p><ul><li><code>value</code> - The value.</li></ul></p><hr /></details>
 
 ___
 ## Fields
